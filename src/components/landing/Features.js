@@ -158,7 +158,7 @@ const MockInviteUI = () => (
 
 // --- Main Component ---
 
-const Features = ({ onSignIn, isLoading = false }) => {
+const Features = () => {
   const [activeTab, setActiveTab] = useState(0);
   const [isAutoRotating, setIsAutoRotating] = useState(true);
   const resumeTimeoutRef = useRef(null);
@@ -369,22 +369,14 @@ const Features = ({ onSignIn, isLoading = false }) => {
             </div>
           </div>
 
-          <div className="md:col-span-2 bg-gradient-to-r from-yelp-red to-orange-600 rounded-3xl p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden group">
+          <div className="md:col-span-2 bg-gradient-to-r from-yelp-red to-orange-600 rounded-3xl p-8 text-white flex flex-col items-center justify-center gap-6 relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-64 h-64 bg-white opacity-10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:opacity-30 duration-400 transition-opacity" />
-            <div className="relative z-10">
-              <h4 className="text-2xl font-bold mb-2">Ready to eat?</h4>
+            <div className="relative z-10 text-center">
+              <h4 className="text-2xl font-bold mb-2">Cravemate</h4>
               <p className="text-red-100">
-                Start your first group chat in seconds. No account required to join.
+                A smart group chat for making dining decisions together.
               </p>
             </div>
-            <button
-              type="button"
-              onClick={onSignIn}
-              disabled={isLoading}
-              className="relative z-10 bg-white text-yelp-red px-6 py-3 rounded-full font-bold shadow-lg duration-300 hover:shadow-xl hover:scale-105 transition-all flex items-center gap-2 shrink-0 disabled:opacity-60 disabled:hover:shadow-lg disabled:hover:scale-100"
-            >
-              Start a Group <ArrowRight size={18} />
-            </button>
           </div>
         </div>
       </div>
